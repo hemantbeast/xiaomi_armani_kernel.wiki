@@ -84,7 +84,7 @@
 * Sound Control update
 * Selinux set permissive on boot
 
-### Phantom v1 [21/11/1015]:
+### Phantom v1 [21/11/2015]:
 
 * First Release
 * Compiled with UBER TC 4.9.4 20151101
