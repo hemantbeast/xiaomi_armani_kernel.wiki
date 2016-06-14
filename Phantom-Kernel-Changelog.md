@@ -1,4 +1,4 @@
-## Phantom v7 [14/06/2016]:
+### Phantom v7 [14/06/2016]:
 
 * Compiled with Hyper Toolchain 4.9 (SMxU)
 * Updated kernel source to LA.BF.1.1.3_rb1.13
@@ -15,7 +15,7 @@
 * Update zram and zsmalloc to latest revision
 * Rest [here](https://github.com/hemantbeast/xiaomi_armani_kernel/commits/phantom-v7-cm)
 
-## Phantom v6 [10/04/2016]:
+### Phantom v6 [10/04/2016]:
 
 * Compiled with UBER-TC 4.9.4
 * Based on new LA.BF.1.1.3_rb1.11 kernel sources
@@ -30,7 +30,7 @@
 * Fix charging and vibrator issues
 * Rest [here](https://github.com/hemantbeast/xiaomi_armani_kernel/commits/phantom-v6-cm)
 
-## Phantom v5 [14/01/2016]:
+### Phantom v5 [14/01/2016]:
 
 * Compiled with SABERMOD 5.3 Toolchain
 * Implemented [LoUIS cache](https://lwn.net/Articles/516901/)
@@ -45,14 +45,14 @@
 * Optimize square root algorithm
 * Rest [here](https://github.com/hemantbeast/xiaomi_armani_kernel/commits/phantom-cm)
 
-## Phantom v4 [09/01/2016]:
+### Phantom v4 [09/01/2016]:
 
 * Fix power off charging
 * Ext4 file system update
 * Sweep2wake added
 * Misc Update [here](https://github.com/hemantbeast/xiaomi_armani_kernel/commits/phantom-cm)
 
-## Phantom v3 [06/01/2016]:
+### Phantom v3 [06/01/2016]:
 
 * Updates from Armani-dev CM-13.0 R10
 * Auo Panel fixed
@@ -64,7 +64,7 @@
 * Adaptive LMK
 * Add some Xiaomi Changes
 
-## Phantom v2 [01/01/2016]:
+### Phantom v2 [01/01/2016]:
 
 * Compiled with UBER TC 5.2
 * Based on latest LA.BF.1.1.3_rb1.6 sources
@@ -83,7 +83,7 @@
 * Sound Control update
 * Selinux set permissive on boot
 
-## Phantom v1 [21/11/1015]:
+### Phantom v1 [21/11/1015]:
 
 * First Release
 * Compiled with UBER TC 4.9.4 20151101
