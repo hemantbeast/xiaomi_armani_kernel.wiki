@@ -6,6 +6,7 @@
 * F2FS updates from Armani-dev
 * Upstream to Linux 3.4.112
 * Removed IntelliPlug and IntelliThermal v2
+* Added smartmax_eps cpufreq governor
 * Added AutoSMP Hotplug
 * Added MSM Thermal from showp1984 git
 * Update governors to be more battery friendly
