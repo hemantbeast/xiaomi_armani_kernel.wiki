@@ -51,7 +51,7 @@
 * Fix power off charging
 * Ext4 file system update
 * Sweep2wake added
-* Misc Update [here](https://github.com/hemantbeast/xiaomi_armani_kernel/commits/phantom-cm)
+* Misc Update [here](https://github.com/hemantbeast/xiaomi_armani_kernel/commits/ee03fa7bf062627b726079313a088d28b589d06c)
 
 ### Phantom v3 [06/01/2016]:
 
